@@ -1,0 +1,3 @@
+Bitcoin: $47,201 (6 Dec close) after a flush to $40,953 — lowest since Jan 2024 — and a 15% snap-back. December range $40,884–$61,500; down 37.8% in a month, 46.9% YTD; 24h volume $47B. The trigger was fear that AI breaks encryption (Reuters, 7 Dec): a narrative shock, not a Bitcoin breakage, which is why the flush partly reversed within hours.
+
+Christmas Day close call: $48,300, range $41,000–$53,700, confidence ~32% (about one-in-three the close lands in range). Bear 25% retests $41,000; base 45% reaches $48,800 (38% retracement of the December fall); bull 30% reaches $53,700 (62% retracement). Wrong if: a daily close under $41,000, or the AI-encryption fear becomes a concrete break.
